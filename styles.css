@@ -417,8 +417,8 @@ h1 em {
 .card-drift {
   grid-column: span 7;
   background:
-    radial-gradient(circle at 85% 18%, rgba(255, 115, 24, 0.3), transparent 16rem),
-    linear-gradient(145deg, #2a1511 0%, #14161c 43%, #101117 100%);
+    radial-gradient(circle at 85% 18%, rgba(114, 75, 211, 0.26), transparent 16rem),
+    linear-gradient(145deg, #103037 0%, #101824 43%, #101117 100%);
 }
 
 .card-checkers {
@@ -496,8 +496,20 @@ h1 em {
   transform: scale(1.025);
 }
 
+.card-drift .card-kicker {
+  color: #7ce9e5;
+}
+
+.card-drift .game-art {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  min-height: 0;
+  flex: 1 0 auto;
+}
+
 .card-drift .game-art img {
-  object-position: center 56%;
+  position: absolute;
+  inset: 0;
 }
 
 .card-checkers .game-art img {
@@ -857,6 +869,154 @@ a.store-badge:hover {
   color: var(--text);
 }
 
+.game-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-top: 12px;
+  font-size: .85rem;
+  font-weight: 700;
+}
+
+.game-legal-links a {
+  padding: 6px 0;
+  color: #e0d1ff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.game-legal-links a:hover {
+  color: white;
+}
+
+/* Product directories and document switcher */
+.directory {
+  max-width: 1000px;
+  min-height: 72vh;
+}
+
+.directory h1 {
+  font-size: clamp(1.875rem, 8.75vw, 5.75rem);
+  line-height: 1.04;
+}
+
+.directory h1 + p {
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-block: 24px;
+}
+
+.product-list a {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 16px;
+  min-height: 104px;
+  padding: clamp(16px, 2.4vw, 32px);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-bright);
+  background: linear-gradient(110deg, var(--wash), transparent 85%), var(--panel);
+  font: 700 clamp(1.05rem, 1.85vw, 1.4rem)/1.2 "Space Grotesk", sans-serif;
+}
+
+.product-illegal-drift, .drift-legal, .card-drift .game-legal-links {
+  --accent: #7ce9e5;
+  --wash: #11363d;
+}
+
+.product-checkers-flow, .checkers-legal {
+  --accent: #d3b6ff;
+  --wash: #352749;
+}
+
+.product-linguoteka {
+  --accent: var(--lime);
+  --wash: #293621;
+}
+
+.product-illegal-drift-night, .original-legal {
+  --accent: var(--orange-soft);
+  --wash: #39261e;
+}
+
+.product-list svg, .product-list span:last-child, .legal-main .legal-hero .eyebrow,
+.legal-main .legal-document a, .legal-main .legal-meta a, .card-drift .game-legal-links a {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+.product-list small {
+  display: block;
+  margin-top: 5px;
+  color: #cbc9d4;
+  font: 600 .85rem Manrope, sans-serif;
+}
+
+.product-list a:is(:hover, :focus-visible, [aria-current]) {
+  border-color: var(--accent);
+}
+
+.product-switch {
+  margin-bottom: 14px;
+}
+
+.product-switch summary, .other-list, .legal-meta a {
+  width: fit-content;
+  padding-block: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.other-list, .legal-meta a {
+  display: inline-block;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.product-switch summary::marker, .other-list {
+  color: var(--accent, var(--orange-soft));
+}
+
+.product-switch .product-list {
+  margin-top: 8px;
+}
+
+.product-switch .product-list a {
+  min-height: 64px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  font-size: 1rem;
+}
+
+@media (max-width: 760px) {
+  .product-list {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .product-list a {
+    min-height: 80px;
+    gap: 12px;
+    border-radius: 18px;
+  }
+
+  .legal-main .legal-hero {
+    padding: 26px 22px;
+    gap: 16px;
+  }
+
+  .legal-main .legal-hero h1 {
+    font-size: clamp(2.35rem, 10.6vw, 3.2rem);
+    line-height: 1.04;
+  }
+}
+
 /* Legal pages */
 .legal-main {
   padding-block: 38px 90px;
@@ -864,7 +1024,7 @@ a.store-badge:hover {
 
 .legal-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, 360px);
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 260px);
   align-items: end;
   gap: 44px;
   margin-bottom: 28px;
@@ -965,6 +1125,7 @@ a.store-badge:hover {
 }
 
 .legal-document a {
+  overflow-wrap: anywhere;
   color: var(--orange-soft);
   text-decoration: underline;
   text-decoration-color: rgba(255, 179, 111, 0.4);
@@ -1002,6 +1163,15 @@ a.store-badge:hover {
 
   .game-card {
     min-height: 600px;
+  }
+
+  .game-card.card-drift {
+    min-height: 0;
+  }
+
+  .legal-hero {
+    grid-template-columns: 1fr;
+    gap: 22px;
   }
 
   .linguoteka-card {
@@ -1142,11 +1312,6 @@ a.store-badge:hover {
     padding-top: 10px;
   }
 
-  .legal-hero {
-    grid-template-columns: 1fr;
-    gap: 22px;
-  }
-
   .legal-layout {
     grid-template-columns: 1fr;
   }
@@ -1180,6 +1345,10 @@ a.store-badge:hover {
 
   .game-card h3 {
     font-size: 2.7rem;
+  }
+
+  .card-drift h3 {
+    font-size: min(11vw, 2.7rem);
   }
 
   .reader-copy {
