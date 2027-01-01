@@ -10,7 +10,7 @@
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=20261225">
 </head>
 <body>
@@ -57,7 +57,7 @@
         <p class="eyebrow">Illegal Drift: Night Battles</p>
         <h1>Privacy Policy</h1>
       </div>
-      <p class="legal-meta"><strong>Last updated</strong><time datetime="2026-12-27">December 27, 2026</time><br>
+      <p class="legal-meta"><strong>Last updated</strong><time datetime="2027-01-01">January 1, 2027</time><br>
         <a href="illegal-drift-terms.html">Terms &amp; Conditions <span aria-hidden="true">→</span></a>
       </p>
     </header>
@@ -66,33 +66,44 @@
       <aside class="legal-toc" aria-label="On this page">
         <strong>On this page</strong>
         <a href="#scope">About this policy</a>
-        <a href="#saves">Profiles and Clash replays</a>
+        <a href="#saves">Driver profiles</a>
+        <a href="#replays">Clash replay sharing</a>
         <a href="#analytics">Optional analytics</a>
         <a href="#diagnostics">Diagnostics and support</a>
         <a href="#sharing">Who receives data</a>
         <a href="#retention">Data retention</a>
-        <a href="#rights">Your rights and deletion</a>
+        <a href="#rights">Delete your account or data</a>
         <a href="#contact">Children and contact</a>
       </aside>
 
       <article class="legal-document">
         <section id="scope">
           <h2>Playing Illegal Drift: Night Battles</h2>
-          <p>Oleksandr Burlaka, trading as Juicy Paws Games, is responsible for how we handle your information in the player version of Illegal Drift: Night Battles. You can play as a guest. Sharing qualifying replays is part of Clash, including for guests. Gameplay analytics are optional. The game has no ads or in-app purchases.</p>
+          <p>Oleksandr Burlaka, trading as Juicy Paws Games, is the data controller for Illegal Drift: Night Battles. You can play as a guest, enter Clash without sharing your drives and decline gameplay analytics. The game has no ads or in-app purchases.</p>
+          <p>To change what you share, open <strong>Settings</strong> in the garage. For account deletion or help removing a replay, see <a href="#rights">Delete your account or data</a>.</p>
           <p>If your game is called <strong>Illegal Drift Night</strong>, see the <a href="illegal-drift-night-privacy.html">original game’s privacy policy</a>.</p>
         </section>
 
         <section id="saves">
-          <h2>Your profile and recorded drives</h2>
-          <p>The game stores your driver nickname, avatar, cars, paint choices, reputation, results, personal bests, ghost runs and settings on your device. It uses those records to load your garage, track progress, match opponents and let you race your personal best.</p>
-          <p>Clash is asynchronous multiplayer. When you enter matchmaking, Unity Authentication provides a player identifier so the game can find opponents. When you complete a qualifying Clash, the game automatically shares a replay through Unity Cloud Save so other players can race against your drive later. Sharing is part of Clash even when optional analytics is off. If you play offline, the game queues qualifying replays and sends them when you reconnect. Practice, tutorials and career challenges do not contribute replays to this pool.</p>
-          <p>Other players can access the shared data through the game service. It includes a generated racing alias, pseudonymous driver and replay identifiers, an avatar, car and paint, track and rules, traffic settings, race time, score, reputation, skill rating, the fraction of the race you drove manually, and the car’s position, rotation and score over time. The replay does not include your chosen nickname, raw touches, sign-in details or private profile save.</p>
-          <p>Where sign-in is available, you can optionally connect Apple, Google or Facebook to save and restore your driver. The provider handles sign-in. Unity Authentication uses the provider’s identifier and sign-in token to link the account. Unity Cloud Save stores a separate private driver profile including your nickname, avatar, garage choices, results and progress. We do not receive your provider password.</p>
+          <h2>Your driver profile</h2>
+          <p>The game saves your nickname, avatar, cars, paint choices, reputation, results, personal bests, ghost runs and settings on your device. These let you pick up where you left off and race your own best drive. Choose a nickname that leaves out personal details.</p>
+          <p>You can link a driver through Apple, Google or Facebook where available. The provider handles sign-in. Unity Authentication uses an identifier and a sign-in token to link or restore your driver. We do not receive your provider password.</p>
+          <p>For linked drivers, Unity Cloud Save stores a private backup of your driver ID, nickname, avatar, garage, results, personal best scores and progress. Your personal ghost files stay on the device. Linking a driver does not turn on public replay sharing.</p>
+        </section>
+
+        <section id="replays">
+          <h2>Clash replay sharing</h2>
+          <p>Clash lets you race recorded drives. Online matchmaking and rankings use a separate Unity Authentication player ID to find opponents and scores. You can use both with sharing off. The game also includes recorded opponents for offline play and when a suitable online match is unavailable.</p>
+          <p><strong>Play without sharing.</strong> Choose <strong>Play Without Sharing</strong> after the tutorial or <strong>Don’t Share</strong> if the replay prompt appears. You can also switch off <strong>Settings → Replay Sharing</strong> before your first Clash.</p>
+          <p><strong>Share your drives.</strong> When the first-use notice says that tapping <strong>Clash</strong> will share future runs, tapping it both starts matchmaking and enables sharing. You can also enable sharing in Settings. The game remembers this choice for that driver on this device, separately from analytics.</p>
+          <p>With sharing on, the game automatically sends qualifying completed Clash runs to Unity Cloud Save. Other players can race your ghost and see your scores under a generated racing alias. Tutorial, Practice, career rival and Records runs are excluded. Offline uploads wait for a connection. A newer qualifying run on the same layout can replace one waiting to upload.</p>
+          <p><strong>What other players can access.</strong> The game service makes the alias, pseudonymous driver and replay IDs, avatar, car, paint, track, race rules, traffic settings, time, score, reputation, skill rating and proportion driven manually available with the replay. The ghost uses the car’s position, rotation and score over time. Shared replays exclude your chosen nickname, raw touches, sign-in details and private save.</p>
+          <p><strong>Stop sharing.</strong> Switch off <strong>Settings → Replay Sharing</strong> on each device where you enabled it. This cancels queued uploads and stops future ones. A transfer already underway may finish. Turning sharing back on only applies to new drives. For runs already online, see <a href="#rights">how to request removal</a>.</p>
         </section>
 
         <section id="analytics">
           <h2>Optional gameplay analytics</h2>
-          <p>If you select <strong>Allow</strong>, we use Unity Analytics to see where players struggle, improve matchmaking and balance races. You can choose <strong>No thanks</strong> and still play. Change your choice at any time in <strong>Settings → Analytics</strong>.</p>
+          <p>If you select <strong>Allow Analytics</strong>, we use Unity Analytics to see where players struggle, improve matchmaking and balance races. You can choose <strong>No thanks</strong> and still play. This choice applies across drivers on this installation. Change it at any time in <strong>Settings → Analytics</strong>.</p>
           <p>Unity processes identifiers for your installation or player, device and operating system details, app version, session information and IP address. An IP address can indicate approximate location. The game does not request GPS access.</p>
           <p>Gameplay events can include your car, track, control preferences, race times, scores, penalties, collisions, drift statistics, reputation and rewards. We exclude your nickname, full driving replays and raw touches from those events.</p>
           <p>Switching analytics off stops new gameplay analytics collection. To request deletion of data already sent, <a href="#rights">contact us</a>.</p>
@@ -100,36 +111,41 @@
 
         <section id="diagnostics">
           <h2>Keeping the game running</h2>
-          <p>Separately from optional gameplay analytics, Unity diagnostics may send an installation identifier, device and app details, crash reports and error information to Unity. We use these reports to find faults and improve stability. The Analytics switch controls gameplay events only.</p>
-          <p>If you email us, we use your email address, message and any attachments to answer you and resolve the issue. Please leave out passwords and unrelated personal details.</p>
+          <p>At startup and periodically while online, the game checks Unity Remote Config for updates, maintenance, announcements and available features. These requests use a separate anonymous Unity sign-in, even for guests. Unity can process player and installation identifiers, IP address and technical request details to deliver these settings. The game caches the last usable settings on your device.</p>
+          <p>Separately from optional gameplay analytics, Unity Diagnostics may send an installation identifier, device and app details, crash reports and error information to Unity. We use these reports to find faults and improve stability. The Analytics switch controls gameplay events only.</p>
+          <p><strong>Settings → Contact Support</strong> opens your email app. If you send a message, we use your email address, message and any attachments to answer you and resolve the issue. Please leave out passwords and unrelated personal details.</p>
         </section>
 
         <section id="sharing">
           <h2>Service providers and safeguards</h2>
-          <p>We use Unity Authentication and Unity Cloud Save to identify participating drivers, store shared replays and find opponents of similar skill. Unity also provides diagnostics and optional analytics. If you choose a sign-in provider, it processes the sign-in under its own privacy policy. Our email provider handles support correspondence. Apple and Google handle store downloads, reviews and any reports you choose to share through their platforms under their own privacy policies. We do not sell your information or use it for targeted advertising.</p>
-          <p>Providers may process information in other countries. We rely on appropriate safeguards where required for transfers and limit access to private profile information to those who need it for these purposes. We may also disclose information when legally required. No storage or transmission method is completely secure.</p>
-          <p>Where a legal basis is required, we rely on consent for optional analytics, performance of our agreement with you for game features such as saving progress and sharing replays for Clash, and our legitimate interests in resolving support requests and keeping the game stable, subject to your rights.</p>
-          <p>Read more in <a href="https://unity.com/legal/privacy-policy">Unity’s privacy policy</a>, <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://www.facebook.com/privacy/policy/">Meta’s privacy policy</a>.</p>
+          <p>We use Unity Authentication and Unity Cloud Save to identify participating drivers, store shared replays and find opponents of similar skill. Unity also delivers game settings, diagnostics and optional analytics. If you choose a sign-in provider, it processes the sign-in under its own privacy policy. Our email provider handles support correspondence. Apple and Google handle store downloads, reviews and any reports you choose to share through their platforms under their own privacy policies. We do not sell your information or use it for targeted advertising.</p>
+          <p>Providers may process information in other countries. Where required, we use appropriate transfer safeguards. You can <a href="#contact">contact us</a> for information about the safeguards that apply and how to obtain a copy. We limit access to private profiles to those who need it for the purposes described here. We may also disclose information when legally required. No storage or transmission method is completely secure.</p>
+          <p>Where the GDPR applies, we rely on your consent for optional replay sharing and gameplay analytics. We process the data needed to provide the game under our agreement with you, including saving progress, matching opponents and delivering game settings. We rely on our legitimate interests in keeping the game secure and stable and answering support requests, subject to your rights. We also process information when required by law.</p>
+          <p>Read more in <a href="https://unity.com/legal/privacy-policy">Unity’s privacy policy</a>, <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>, <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://www.facebook.com/privacy/policy/">Meta’s privacy policy</a>.</p>
         </section>
 
         <section id="retention">
           <h2>How long information is kept</h2>
           <p>Local progress stays on your device until it is replaced or deleted. Clearing app storage or deleting the game may erase it. Any device backups are managed through your device or backup provider. A linked cloud profile is kept until the account is deleted or the data is otherwise removed.</p>
-          <p>The game keeps the latest qualifying replay for each layout under your replay account. It replaces that replay when you upload another qualifying run on the same layout. The latest replay has no automatic expiry. Deleting the app or changing devices may leave earlier replays online. Email <a href="mailto:contact@juicypawsgames.com">contact@juicypawsgames.com</a> for help with access or deletion. If possible, include the racing alias shown when you search for a Clash, your platform and the approximate date of your last race.</p>
-          <p><a href="https://docs.unity.com/en-us/analytics/faq">Unity Analytics</a> keeps raw events for 13 months. Dashboard metrics and user profiles can remain until deletion is requested or initiated. <a href="https://docs.unity.com/en-us/cloud/developer-data/privacy-overview">Unity Diagnostics</a> has a default retention period of 90 days for personal data.</p>
+          <p>Each replay account holds the latest uploaded replay for each layout until it is replaced or deleted. There is no automatic expiry. Turning sharing off, uninstalling or changing devices does not remove published runs. Separate replay accounts from previous installations may still hold earlier uploads.</p>
+          <p>Unity Authentication normally keeps identifiers until deleted. The game uses separate sign-ins for release checks, replays and linked profiles. <a href="https://docs.unity.com/en-us/remote-config/privacy-and-consent/overview">Unity Remote Config</a> does not retain personal data. For help with separate service identifiers, <a href="#rights">contact us</a>.</p>
+          <p><a href="https://docs.unity.com/en-us/analytics/FAQ">Unity Analytics</a> keeps raw events for 13 months. Dashboard metrics and user profiles can remain until deletion is requested or initiated. <a href="https://docs.unity.com/en-us/cloud/developer-data/privacy-overview">Unity Diagnostics</a> has a default retention period of 90 days for personal data.</p>
           <p>We keep support messages as long as needed to address your request, resolve disputes or meet legal obligations.</p>
         </section>
 
         <section id="rights">
-          <h2>Access or delete your data</h2>
-          <p>Email <a href="mailto:contact@juicypawsgames.com">contact@juicypawsgames.com</a> to request access, correction or deletion. Include the game title, platform, app version if known and what you want us to do. Please contact us before uninstalling if possible. We may need an installation identifier to find records and verify your request. A driver nickname alone may not identify analytics records.</p>
-          <p>Depending on where you live, you may also have rights to object, restrict processing, obtain a portable copy or complain to your local data protection authority. You may withdraw consent at any time without affecting earlier processing. Some records may need to be kept by law.</p>
+          <h2>Delete your account or data</h2>
+          <p><strong>Delete a linked game account.</strong> While online, select the driver you want to delete. From the garage, open <strong>Settings → Accounts → Delete Account</strong>. Check the driver name and confirm. You may need to sign in again. If interrupted, reconnect and choose <strong>Retry Deletion</strong>.</p>
+          <p>Deletion permanently removes that driver’s linked game account, private cloud save, local progress and personal ghosts on this device, plus queued and published replays tied to the current replay account. It leaves your Apple, Google or Facebook account intact. Other devices, earlier installations and device backups may hold separate copies.</p>
+          <p><strong>Request deletion by email.</strong> You can <a href="mailto:contact@juicypawsgames.com?subject=Illegal%20Drift%3A%20Night%20Battles%20%E2%80%94%20Deletion%20request">request account or data deletion</a> at <a href="mailto:contact@juicypawsgames.com">contact@juicypawsgames.com</a> even if you are a guest or no longer have the app. Specify Illegal Drift: Night Battles, your platform and what to remove. You can ask us to remove a replay without deleting your driver. For replay requests, include the alias under <strong>Settings → Replay Sharing</strong>, track and approximate race date if available.</p>
+          <p>For earlier installations, analytics, diagnostics or other service records, tell us which records you want us to locate. We may ask for an installation ID or other details to verify your request. Please never send passwords or sign-in codes. We may retain records that the law requires us to keep.</p>
+          <p><strong>Your other rights.</strong> Contact us to request access or correction. Depending on where you live, you may also request a portable copy, object to or restrict processing, or complain to your local data protection authority. You may withdraw consent at any time. This does not affect the lawfulness of processing before withdrawal.</p>
         </section>
 
         <section id="contact">
           <h2>Children, updates and contact</h2>
           <p>We do not knowingly collect personal information from children under 13. Parents or guardians who believe a child has shared personal information can contact us to investigate and arrange deletion.</p>
-          <p>We will post updates here with a revised date and provide additional notice or ask for consent where required. For privacy questions, write to Oleksandr Burlaka at Juicy Paws Games at <a href="mailto:contact@juicypawsgames.com">contact@juicypawsgames.com</a>.</p>
+          <p>We will post updates here with a revised date and provide additional notice or ask for consent where required. For privacy questions, email Oleksandr Burlaka, Juicy Paws Games, at <a href="mailto:contact@juicypawsgames.com">contact@juicypawsgames.com</a>.</p>
         </section>
       </article>
     </div>
@@ -137,7 +153,7 @@
 
   <footer class="site-footer">
     <div class="site-shell footer-inner">
-      <p>© 2026 Juicy Paws Games. Crafted with curious paws.</p>
+      <p>© 2027 Juicy Paws Games. Crafted with curious paws.</p>
       <nav class="footer-links" aria-label="Legal navigation">
         <a href="illegal-drift-privacy.html" aria-current="page">Privacy</a>
         <a href="illegal-drift-terms.html">Terms</a>
